@@ -1,0 +1,105 @@
+Exam
+Frist: fr. 15. mai 2026 13.59Frist: fr. 15. mai 2026 13.59
+ikke vurdert
+
+Tilgjengelig til 15. mai 2026 13.59Tilgjengelig til 15. mai 2026 13.59
+Introduction
+This assignment will be graded and will determine your final grade in the course. As a graded exam the rules on cheating also applies here. See the official rules on cheatingLenker til en ekstern side. for details.
+
+Make sure you pass the assignments before the final assignment deadline. Any students missing assignments will be withdrawn from the exam and will not be graded.
+
+Important: You must deliver this exam in Inspera before the delivery deadline. It will not be possible to deliver after the deadline and you will automatically receive the grade F. Your delivery will only be graded once, after the deadline has passed. Any questions or problems with Inspera must be passed to the exam officeLenker til en ekstern side..
+
+This delivery is done as a group so make sure you put together a group in Inspera before delivering. You can change groups from the assignments if you want to.
+
+You can choose to present in Norwegian or English. Documentation must be in English.
+
+Max group size: 6
+
+To get access to gitlab: Add every member to a free Project Group here in Canvas.
+
+Job description
+You have been hired to consult Auby & Brinch Finance in their plans to improve and expand their development team. The job description from the business is fairly general, so it's up to your team to present what you think is important and relevant.
+
+Auby & Brinch Finance is a company consisting of ~70 general employees and 3 software developers. The plan is to expand the current software development team to ~5 people within 3 months and another team of ~5 within 12 months. The software team as it stands now consists of general developers with little DevOps experience. One developer has the role of leader, the other two are general developers.
+
+The software being developed is used in house by the rest of the employees. The software is a web site to manage employees, customers and jobs. The software is crucial to the operation of the business and will play an important role as the company grows.
+
+They use a self-hosted instance of GitLab EE as git repository and have prepared a Kubernetes installation to host the application
+
+Link to the software source code (use this for setup and modifications): https://github.com/XD-DENG/flask-exampleLenker til en ekstern side.
+
+(obviously this is not the software described in the imagined setting above, but let's pretend... also note that the example is a bit outdated and might require updates to dependencies)
+
+Current working practices for the development team is as follows:
+
+The team meets on Mondays to discuss the plan for the week
+Each team member writes down the tasks they will do this week
+Each developer works on their own machine and submits changes to the main branch
+At the end of the week, the team leader manually tests the software and transfers the new release to the internal server
+The team is not using any tools other than the development IDE and email. Bugs and issues are handled as they are reported.
+
+Your task is to analyze the team's working practices and compare them to current best practices in the field. The company will use your analysis and recommendations as a base for improving their working practices and for staffing up the teams. The team wishes for a working DevOps setup with their application as a reference.  would like your assistance in doing so.
+
+Solution requirements
+Automated testing with test coverage
+Automated deployment to staging environment
+Automated deployment to production environments with manual approvement
+Both staging and production environment hosted in the provided Kubernetes cluster as separate namespaces
+Development should use an SQLite database for simplicity
+Staging and production should use a postgres database
+Staging and production should use Gunicorn (https://gunicorn.org/Lenker til en ekstern side.)
+Source code should not be stored in the container hosted in Kubernetes
+Container images should be stored in GitLab container registry
+The provided local GitLab EE must be used for git repository
+The provided local Kubernets cluster must be used for hosting the application
+Presentation requirements
+The presentation should cover the following topics:
+
+Introduction
+What is DevOps? A general introduction to the team
+Analysis
+Risks and weak points of the current working practices
+Solutions
+A description of the new setup
+Suggested workflow using this setup
+Demo
+Short demonstration of a change going from code to production
+Your team is free to add any additional topics you deem important. Make sure to explain both the why and how.
+
+The audience of the presentation is the management and develop team of the company described earlier.
+
+Delivery requirements
+You can use this templateLenker til en ekstern side. for documents if you wish to use Overleaf. The template is a general project template, so the example chapters doesn't fit very well with this project. Replace as you see fit.
+
+Deliver the following as a zip file in Inspera:
+
+Presentation.mp4
+Your video presentation. You do not have to film yourself if you don't want to, slides + audio narration is OK.
+You can record the presentation with OBS StudioLenker til en ekstern side.. Add a window capture (under Sources), select your program, then click "Start Recording".
+Length: 10 minutes
+If you need to do some simple merges or cuts to the video I recommend LosslessCut. It's free and doesn't re-encode the video so it's very fast:
+https://mifi.github.io/lossless-cut/Lenker til en ekstern side.
+Presentation.pdf
+Presentation slides as PDF
+List the full names of all group members on the front page
+Use references as appropriate. You can place references at the bottom of the slides or at the end of the presentation
+Process Guide.pdf
+Document describing the new suggested work process for the company employees
+Remember references here as well
+Setup Guide.pdf
+Documentation on how to install the tools
+Documentation on how to use the supplied configuration files
+Appendices (directory)
+Configuration files
+Source code for the modified application
+Other things you deem relevant
+Individual reports per person
+(What has each person done in the project, be specific. Written by each group member.)
+Evaluation Criteria
+The exam will be evaluated using the following criteria (not in order of priority)
+
+How well the presentation and documentation conveys the content
+How well the analysis documents the risks and weak points of the current workflow 
+How well the suggested solution incorporates DevOps concepts
+To what degree the solution requirements are fulfilled 
